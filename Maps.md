@@ -2,7 +2,8 @@ These are all the maps using their file names from in the game, since there isn'
 </b>  
 </b>  
 # Tropical Biome
-The following maps are in the tropical biome
+The following maps are in the tropical biome  
+
 ## Tropical_Arena_01
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_2.png?raw=true)
@@ -16,13 +17,17 @@ The following maps are in the tropical biome
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%204/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%204/View_2.png?raw=true)
 ## Tropical_Arena_05
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%205/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%205/View_2.png?raw=true)
 ## Tropical_Arena_06
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%206/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%206/View_2.png?raw=true)
 ## Tropical_Arena_07
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%207/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%207/View_2.png?raw=true)
 ## Tropical_Arena_08
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_2.png?raw=true)
 ## Tropical_Boss_01
 
 ## Tropical_Boss_02
