@@ -1,10 +1,28 @@
-These are all the maps using their file names from in the game, since there isn't a naming system, i just kept them as is, they have the same name in CCSM  
+These are all the maps using their file names from in the game since there isn't a naming system, I just kept them as is, they have the same name in CCSM  
 
-</b>  
-</b>  
-# Tropical Biome
-The following maps are in the tropical biome  
- 
+# Tropical Biome  
+### Arenas
+[Tropical_Arena_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_01)  
+[Tropical_Arena_02](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_02)  
+[Tropical_Arena_03](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_03)  
+[Tropical_Arena_04](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_04)  
+[Tropical_Arena_05](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_05)  
+[Tropical_Arena_06](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_06)  
+[Tropical_Arena_07](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_07)  
+[Tropical_Arena_08](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_08)  
+### Hordes
+[Tropical_Horde_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_01)  
+[Tropical_Horde_02](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_02)  
+[Tropical_Horde_03](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_03)  
+[Tropical_Horde_04](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_04)  
+[Tropical_Horde_05](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_05)  
+[Tropical_Horde_06](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_06)  
+[Tropical_Horde_07](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_07) 
+### Parkour
+[Tropical_Parkour_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_parkour_01)  
+### Boss
+[Tropical_Boss_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_boss_01)     
+[Tropical_Boss_02](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_boss_02)     
 ## Tropical_Arena_01
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_2.png?raw=true)
@@ -29,24 +47,33 @@ The following maps are in the tropical biome
 ## Tropical_Arena_08
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_2.png?raw=true)
-## Tropical_Boss_01
-
-## Tropical_Boss_02
-
 ## Tropical_Horde_01
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_2.png?raw=true)
 ## Tropical_Horde_02
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%202/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%202/View_2.png?raw=true)
 ## Tropical_Horde_03
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%203/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%203/View_2.png?raw=true)
 ## Tropical_Horde_04
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%204/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%204/View_2.png?raw=true)
 ## Tropical_Horde_05
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_2.png?raw=true)
 ## Tropical_Horde_06
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%206/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%206/View_2.png?raw=true)
 ## Tropical_Horde_07
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%207/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%207/View_2.png?raw=true)
 ## Tropical_Parkour_01
-
-
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_2.png?raw=true)
+## Tropical_Boss_01
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%201/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%201/View_2.png?raw=true)
+## Tropical_Boss_02
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%202/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%202/View_2.png?raw=true)
