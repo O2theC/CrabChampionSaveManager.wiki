@@ -1,9 +1,10 @@
-These are all the maps using their file names from in the game, since there isn't a naming system, i just kept them as is, they have the same name in CCSM   
+These are all the maps using their file names from in the game, since there isn't a naming system, i just kept them as is, they have the same name in CCSM  
+
 </b>  
 </b>  
 # Tropical Biome
 The following maps are in the tropical biome  
-
+ 
 ## Tropical_Arena_01
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_2.png?raw=true)
