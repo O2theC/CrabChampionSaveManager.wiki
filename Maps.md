@@ -97,6 +97,10 @@ on a side note, if you want to use these pictures for anything, go ahead, wiki, 
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_2.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_3.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_4.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_5.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_6.png?raw=true)
 ## Tropical_Boss_01
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%201/View_1.png?raw=true)
