@@ -27,64 +27,81 @@ on a side note, if you want to use these pictures for anything, go ahead, wiki, 
 [Tropical_Boss_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_boss_01)     
 [Tropical_Boss_02](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_boss_02)     
 ## Tropical_Arena_01
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%201/View_2.png?raw=true)
 ## Tropical_Arena_02
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%202/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%202/View_2.png?raw=true)
 ## Tropical_Arena_03
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%203/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%203/View_2.png?raw=true)
 ## Tropical_Arena_04
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%204/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%204/View_2.png?raw=true)
 ## Tropical_Arena_05
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%205/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%205/View_2.png?raw=true)
 ## Tropical_Arena_06
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%206/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%206/View_2.png?raw=true)
 ## Tropical_Arena_07
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%207/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%207/View_2.png?raw=true)
 ## Tropical_Arena_08
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_2.png?raw=true)
 ## Tropical_Horde_01
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_2.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_3.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_4.png?raw=true)
 ## Tropical_Horde_02
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%202/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%202/View_2.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%202/View_3.png?raw=true)
 ## Tropical_Horde_03
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%203/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%203/View_2.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%203/View_3.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%203/View_4.png?raw=true)
 ## Tropical_Horde_04
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%204/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%204/View_2.png?raw=true)
 ## Tropical_Horde_05
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_2.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_3.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_4.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%205/View_5.png?raw=true)
 ## Tropical_Horde_06
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%206/View_1.png?raw=true)
-![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%206/View_2.png?raw=true)
 ## Tropical_Horde_07
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%207/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%207/View_2.png?raw=true)
 ## Tropical_Parkour_01
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Parkour%201/View_2.png?raw=true)
 ## Tropical_Boss_01
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%201/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%201/View_2.png?raw=true)
 ## Tropical_Boss_02
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%202/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Boss%202/View_2.png?raw=true)
