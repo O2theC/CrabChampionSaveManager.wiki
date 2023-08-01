@@ -1,5 +1,8 @@
-These are all the maps using their file names from in the game since there isn't a naming system, I just kept them as is, they have the same name in CCSM  
+# This page is WIP
 
+These are all the maps using their file names from in the game since there isn't a naming system, I just kept them as is, they have the same name in CCSM    
+  
+on a side note, if you want to use these pictures for anything, go ahead, wiki, video, to show something to someone, I don't care credit would be nice but it's ok if there is none
 # Tropical Biome  
 ### Arenas
 [Tropical_Arena_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_01)  
