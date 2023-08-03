@@ -155,15 +155,24 @@ on a side note, if you want to use these pictures for anything, go ahead, wiki, 
 ## Arctic_Arena_01
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#arctic-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%201/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%201/View_2.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%201/View_3.png?raw=true)
 ## Arctic_Arena_02
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#arctic-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%202/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%202/View_2.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%202/View_3.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Arena%202/View_4.png?raw=true)
 ## Arctic_Horde_01
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#arctic-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%201/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%201/View_2.png?raw=true)
 ## Arctic_Horde_02
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#arctic-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%202/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%202/View_2.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%202/View_3.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%202/View_4.png?raw=true)
 ## Arctic_Horde_03
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#arctic-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Arctic/Arctic%20Horde%203/View_1.png?raw=true)
