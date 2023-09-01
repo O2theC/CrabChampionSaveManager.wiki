@@ -13,6 +13,9 @@ on a side note, if you want to use these pictures for anything, go ahead, wiki, 
 [Tropical_Arena_06](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_06)  
 [Tropical_Arena_07](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_07)  
 [Tropical_Arena_08](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_08)  
+[Tropical_Arena_09](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_09)  
+[Tropical_Arena_10](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_10)  
+[Tropical_Arena_11](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_arena_11)  
 ### Hordes
 [Tropical_Horde_01](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_01)  
 [Tropical_Horde_02](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical_horde_02)  
@@ -97,6 +100,18 @@ on a side note, if you want to use these pictures for anything, go ahead, wiki, 
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_1.png?raw=true)
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%208/View_2.png?raw=true)
+## Tropical_Arena_09
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%209/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%209/View_2.png?raw=true)
+## Tropical_Arena_10
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%2010/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%2010/View_2.png?raw=true)
+## Tropical_Arena_11
+[Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%2011/View_1.png?raw=true)
+![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Arena%2011/View_2.png?raw=true)
 ## Tropical_Horde_01
 [Back to top](https://github.com/O2theC/CrabChampionSaveManager/wiki/Maps#tropical-biome)  
 ![](https://github.com/O2theC/CrabChampionSaveManager/blob/main/Wiki%20Resources/Tropical/Tropical%20Horde%201/View_1.png?raw=true)
